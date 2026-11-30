@@ -1,0 +1,10 @@
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+    <!-- long: 部分平台仍返回 HTTP 媒体链接；账号请求全部由内置 HTTPS 客户端发起。 -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">kuwo.cn</domain>
+        <domain includeSubdomains="true">kugou.com</domain>
+        <domain includeSubdomains="true">qq.com</domain>
+        <domain includeSubdomains="true">music.126.net</domain>
+    </domain-config>
+</network-security-config>

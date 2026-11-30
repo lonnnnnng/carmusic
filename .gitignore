@@ -1,0 +1,16 @@
+.gradle/
+.kotlin/
+local.properties
+**/build/
+.idea/
+*.iml
+.DS_Store
+*.jks
+*.keystore
+*.p12
+signing.properties
+.env
+.env.*
+dist/
+# long: 真机采集可能含私人账号界面，源码发布只保留脱敏文字验收记录。
+docs/evidence/

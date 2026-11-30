@@ -1,0 +1,5 @@
+# long: 复制为未纳入 Git 的 signing.properties，或用 CARMUSIC_SIGNING_PROPERTIES 指向本机配置文件。
+storeFile=/absolute/path/to/carmusic-release.p12
+storePassword=replace-locally
+keyAlias=carmusic
+keyPassword=replace-locally

@@ -1,0 +1,39 @@
+{
+  "version": "0.0.1",
+  "versionCode": 1,
+  "applicationId": "com.lonng.carmusic",
+  "minSdk": 27,
+  "targetSdk": 36,
+  "tests": {
+    "tests": 93,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "lint": {
+    "errors": 0,
+    "warnings": 33
+  },
+  "artifacts": [
+    {
+      "path": "dist/CarMusic-0.0.1.apk",
+      "bytes": 3800669,
+      "sha256": "92e5bcbd0e4bea7bdfdfe93767f14029fc48514627c4c481864e066006f82d4d",
+      "nativeAbis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "signed": true,
+      "signingCertificateSha256": "6e7d7737b719d08edf227e5f2b1d4e145796eb633833196f53242893643c51ac"
+    }
+  ],
+  "releaseBuild": {
+    "minified": true,
+    "resourcesShrunk": true,
+    "signatureVerifiedForMinSdk27": true,
+    "installedOnPhysicalDevice": false
+  },
+  "runtimeValidation": "功能实测使用此前 Debug 版本；正式证书与红米既有调试证书不同，未覆盖安装以保留账号数据。"
+}
