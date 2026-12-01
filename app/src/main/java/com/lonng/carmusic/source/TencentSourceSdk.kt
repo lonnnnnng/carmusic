@@ -654,7 +654,7 @@ class TencentSourceSdk(
         }.getOrNull()
     }
 
-    private fun parseMusicItem(raw: JsonElement): MusicItem? {
+    internal fun parseMusicItem(raw: JsonElement): MusicItem? {
         val item = raw.jsonObject
         val file = item.obj("file") ?: return null
         val strMediaMid = file.string("media_mid")?.takeIf { it.isNotBlank() } ?: return null
@@ -685,6 +685,8 @@ class TencentSourceSdk(
             sourceExtra = buildMap {
                 put("songmid", songMid)
                 put("strMediaMid", strMediaMid)
+                // long: 只保留明确的取址类型；搜索 type 还会经过客户端模型转换，不能未经核实直接作为 songtype。
+                put("songtype", (item.int("songtype") ?: 0).toString())
                 if (albumMid.isNotBlank()) {
                     put("albumMid", albumMid)
                     put("albumId", albumMid)
@@ -697,7 +699,7 @@ class TencentSourceSdk(
         )
     }
 
-    private fun parsePlaylistMusicItem(raw: JsonElement): MusicItem? {
+    internal fun parsePlaylistMusicItem(raw: JsonElement): MusicItem? {
         val item = raw.jsonObjectOrNull() ?: return null
         // long: new_format 和统一详情接口使用嵌套 file/album；复用搜索映射以保留解析所需媒体 ID、封面和音质。
         if (item.obj("file") != null) return parseMusicItem(item)
@@ -724,6 +726,7 @@ class TencentSourceSdk(
             sourceExtra = buildMap {
                 put("songmid", songMid)
                 put("strMediaMid", mediaMid.ifBlank { songMid })
+                put("songtype", (item.int("songtype") ?: 0).toString())
                 if (albumMid.isNotBlank()) {
                     put("albumMid", albumMid)
                     put("albumId", albumMid)

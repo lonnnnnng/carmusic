@@ -13,7 +13,8 @@
 | MakcRe/KuGouMusicApi | 786fe07514b99158d19b24f7f5cea11977a1db67，MIT | 概念版个人歌单和设备协议对照 |
 | biu（经 yinliu 间接继承） | yinliu 40cdeba；独立上游基线未记录 | 播放器相关中文注释记录了音频焦点恢复和可信控制器的行为参考 |
 | music-assistant/support | [issue 6628](https://github.com/music-assistant/support/issues/6628) | QQ EVkey 请求路径的协议线索 |
-| menghuanshiguang/qqmusic-dl | [公开仓库](https://github.com/menghuanshiguang/qqmusic-dl) | QQ GET/CgiGetVkey 协议对照；本机 QQ 实播尚未通过 |
+| menghuanshiguang/qqmusic-dl | [公开仓库](https://github.com/menghuanshiguang/qqmusic-dl) | QQ GET/CgiGetVkey 兼容协议对照 |
+| 用户提供的 QQ Android 接口分析 | qqmusic-api.md、QQ音乐接口分析.md；本轮核验见 docs/qq-protocol.md | 播放 ReqGson、音乐身份公共头及响应字段的协议参考；未复制反编译源码或 APK |
 
 第三方依赖由 Gradle 管理：AndroidX、Kotlin/kotlinx、OkHttp、ZXing、Bouncy Castle。Bouncy Castle 仅用于 Android 8.1 上的 X25519 原生 JVM 实现，不启动 Node、Go 或外部服务。
 

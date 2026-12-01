@@ -2,7 +2,7 @@
 
 面向 Android 8.1、1024×600 横屏、1 GB 内存车机的独立音乐播放器。应用 ID 为 `com.lonng.carmusic`，与音流和音流车机版并存。
 
-下载：[CarMusic 0.0.1](https://github.com/lonnnnnng/carmusic/releases/tag/v0.0.1) · [更新记录](CHANGELOG.md)。
+下载：[CarMusic 0.0.2](https://github.com/lonnnnnng/carmusic/releases/tag/v0.0.2) · [更新记录](CHANGELOG.md)。
 
 采用 Kotlin + Compose + Media3，固定内置酷我、网易云、酷狗概念版和 QQ 音乐。平台请求由 APK 直接发起，不使用 QuickJS、不导入 JS 音源，也不需要自建 API 服务。
 
@@ -25,7 +25,7 @@
 3. 在搜索、榜单、歌单里选歌；“我的”显示当前平台的个人歌单。
 4. “已保存凭据 · 身份待验证”表示保存了网页登录候选，尚未通过账号接口确认；可点击“验证”。
 
-所有在线播放均使用本机保存的对应平台凭据。QQ 本人创建的歌单和“我喜欢的音乐”歌曲详情已在红米读通；截至 2026-11-30，多种 Vkey 请求仍未返回播放地址，当前样本歌曲码为 `104003`，QQ 实播尚未通过。酷狗概念版本人歌单与完整曲播放已在红米通过。酷我公开歌单与单曲播放已通过；重新通过微信登录后，本人歌单、喜欢歌曲与收藏歌单详情已读通。验证细节见 [酷我协议记录](docs/kuwo-protocol.md)。不能把接口存在或构建成功当作四平台实播通过。
+所有在线播放均使用本机保存的对应平台凭据。四个平台的标准音质样本已在红米完成整曲播放与自动下一首验证。QQ 个人歌单详情 404 已修复，自建歌单 64 首跨页入队通过；同账号在另一台手机的官方 QQ 音乐看广告续时后，CarMusic 无需重新扫码即可播放本次已测受限歌曲。CarMusic 尚无看广告入口，续时仍需在官方 App 完成，有效期和可播歌曲以平台账号权益为准。酷我本人创建、喜欢歌曲及收藏歌单详情已通过。验证细节见 [QQ 协议记录](docs/qq-protocol.md)和[酷我协议记录](docs/kuwo-protocol.md)，不代表所有歌曲或目标车机均已验收。
 
 ## 构建
 
@@ -46,6 +46,7 @@ Debug APK：`app/build/outputs/apk/debug/app-debug.apk`。最低 API 27。正式
 - 架构与后续流程：[docs/architecture.md](docs/architecture.md)
 - 验证记录：[docs/verification.md](docs/verification.md)
 - 酷我个人歌单协议追踪：[docs/kuwo-protocol.md](docs/kuwo-protocol.md)
+- QQ 个人歌单与播放协议追踪：[docs/qq-protocol.md](docs/qq-protocol.md)
 - 来源：[THIRD_PARTY.md](THIRD_PARTY.md)
 
 本仓库是独立工程，发布于 [lonnnnnng/carmusic](https://github.com/lonnnnnng/carmusic)，采用 AGPL-3.0 许可证。当前由本机校验并发布，尚无自动更新功能。
