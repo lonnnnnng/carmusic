@@ -45,6 +45,7 @@ Debug APK：`app/build/outputs/apk/debug/app-debug.apk`。最低 API 27。正式
 - 界面约定：[DESIGN.md](DESIGN.md)
 - 架构与后续流程：[docs/architecture.md](docs/architecture.md)
 - 验证记录：[docs/verification.md](docs/verification.md)
+- 四平台外部 HTTP 地址、请求/响应字段及调用流程：[docs/http-interfaces.md](docs/http-interfaces.md)
 - 酷我个人歌单协议追踪：[docs/kuwo-protocol.md](docs/kuwo-protocol.md)
 - QQ 个人歌单与播放协议追踪：[docs/qq-protocol.md](docs/qq-protocol.md)
 - 来源：[THIRD_PARTY.md](THIRD_PARTY.md)
